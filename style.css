@@ -1,0 +1,93 @@
+html{
+	background:linear-gradient(#c2c2c0,#ffffff);
+	border:solid 3px black;
+}
+
+
+#Survey h1{
+	text-align:center;
+	font-size:40px;
+	font-style:italic;
+	font-weight:bolder;
+}
+
+
+#Survey p{
+	text-align:left;
+	font-size:20px;
+	font-style:normal;
+}
+
+form{
+	background:linear-gradient(#6956fc,#ffffff);
+	padding:15px;
+	margin:25px;
+	border:double black 5px;
+	border-radius:10px;
+}
+
+label{
+	align-items:center;
+	font-size:18px;
+	display:flex;
+	margin-top:10px;
+
+}
+
+#Survey{
+	width:auto;
+}
+
+input{
+	margin-top:5px;
+}
+
+#input-radio,#input-checkbox{
+	dispaly:inline-block;
+/*	relative length unit*/
+	margin-right:0.652rem;
+	min-height:1.25rem;
+	min-width:1.25rem;
+}
+
+
+textarea{
+	min-height:120px;
+	width:100%;
+	padding:10px;
+	resize:vertical;
+	font-size:15px;
+}
+
+.form-control{
+	width: 100%; 
+	max-width: 400px;
+	height:30px;
+	padding:5px;
+	border-radius:5px;
+
+}
+
+button{
+	width:20%;
+	margin-left:40%;
+	background:red;
+	transition:0.3s;
+	font-size:25px;
+	height:30px;
+	font-weight:bolder;
+	text-align: center;
+	padding-bottom:30px;
+}
+
+button:hover{
+	font-size:28px;
+	height:40px;
+	background:greenyellow;
+}
+
+#ty{
+	margin-left:40%;
+	font-size:36px;
+	color:darkred;
+}

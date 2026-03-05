@@ -1,0 +1,82 @@
+<html>
+	<head>
+		<meta charset="UTF-8"> 
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Survey Project</title>
+		<link href="style.css" rel="stylesheet" type="text/css">
+	</head>
+	<body>
+		<div id="Survey">
+			<h1>Loyal Ladies College</h1>
+			<p id="ty">Thank you for choosing us</p>
+
+			<form id="surveyForm">
+				<div class="contents">
+					<label id='name' for="name">Name : <span class="clue">(full name)</span></label>
+					<input type="text" name="name" id="name" class="form-control"placeholder="Enter your Name" required>
+				</div>
+
+				<div class="contents">
+					<label id='email' for="email-address">Email :</label>
+					<input type="email" name="email" id="email" class="form-control" pattern="[a-z0-9._%+-]+@[a-z0-9-]+\.[a-z]{2,}$" placeholder="Enter your Email" required>
+				</div>
+
+				<div class="contents">
+					<label id='age' for="age">Age : <span class="clue">(optional)</span></label>
+					<input type="number" name="age" id="age" class="form-control"  placeholder="Enter your Age">
+				</div>
+
+				<div class="contents">
+					<p>Which Grade are you willing to join?</p>
+					<select id="drop_down"  name="role" class="form-control" style="height:40px;" required >
+						<option disabled selected value>Select Grade</option>
+						<option value="playgroup">PG (Play-Group)</option>
+						<option value="kindergarden">KG (Kindergarden)</option>
+						<option value="g-1">Grade 01</option>
+						<option value="g-2">Grade 02</option>
+						<option value="g-3">Grade 03</option>
+						<option value="g-4">Grade 04</option>
+						<option value="g-5">Grade 05</option>
+						<option value="g-6">Grade 06</option>
+						<option value="g-7">Grade 07</option>
+						<option value="g-8">Grade 08</option>
+						<option value="g-9">Grade 09</option>
+						<option value="g-10">Grade 10</option>
+						<option value="g-11">Grade 11</option>
+						<option value="g-12">Grade 12</option>
+						<option value="g-13">Grade 13</option>
+					</select>
+				</div>
+
+				<div class="contents">
+					<p>How did you hear about us</p>
+					<!-- value why did you create -->
+					<label><input name="student-awarness" value="social-media" type="radio" class="input-radio" checked>Social Media</label><br>
+
+					<label><input name="student-awarness" value="friend" type="radio" class="input-radio" >Through a Friend</label><br>
+
+					<label><input name="student-awarness" value="other" type="radio" class="input-radio" >Other</label>
+				</div>
+
+				<div class="contents">
+					<p>What are the additional activities you are looking forward in LLC?<span>(Check all the ones you want)</span></p>
+					<label><input type="checkbox" name="additional-activity" value="chess" class="input-checkbox">Chess</label><br>
+					<label><input type="checkbox" name="additional-activity" value="tabletennis" class="input-checkbox">Table Tennis</label><br>
+					<label><input type="checkbox" name="additional-activity" value="netball" class="input-checkbox">Netball</label><br>
+					<label><input type="checkbox" name="additional-activity" value="karate" class="input-checkbox">Karate</label><br>
+					<label><input type="checkbox" name="additional-activity" value="inter-school_competitions" class="input-checkbox">Inter School Competitions</label>
+				</div>
+
+				<div class="contents">
+					<p>Any comments or specifications wanted?</p>
+					<textarea name="comment" placeholder="Enter your comment here"></textarea>
+				</div><br>
+
+				<div class="contents">
+					<button type="submit" id="submit" class="submit-button">Submit</button>
+				</div>
+			</form>
+		</div>
+		
+	</body>
+</html>
